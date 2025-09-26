@@ -1,0 +1,572 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.logo {
+  height: 24px;
+  width: 163px;
+}
+
+.search {
+  width: 360px;
+  height: 42px;
+  top: 16px;
+  left: 540px;
+  background-color: #F2F2F2;
+  color: #5C5C5C;
+}
+
+
+.create-ac {
+  width: 230px;
+  height: 21px;
+  top: 27px;
+  left: 1150px;
+}
+
+.create-ac-text {
+  font-size: 16px;
+  font-weight: 500;
+
+}
+
+.create-ac-text-inner-span {
+  font-size: 16px;
+  font-weight: 700;
+  color: blue;
+}
+
+.first-image {
+  /* Width: 1440px; */
+  Height: 440px;
+  top: 72px;
+  background-image: url(assets/first.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+
+}
+
+.image-upper-layer {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.first-image-text {
+  color: #FFFFFF;
+  top: 350px;
+  left: 200px;
+}
+
+.first-image-first-text {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.first-image-second-text {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.allpost-nav {
+  margin: 10px 88px;
+}
+
+.post-span {
+  padding: 10px;
+  color: #8A8A8A;
+}
+
+.selected {
+  color: #000000;
+}
+
+.mid-container {
+  /* width: 100%; */
+  padding: 0 90px;
+}
+
+.post-btn {
+  width: 125px;
+  height: 36px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 7%;
+}
+
+.right-btn {
+  background-color: white;
+}
+
+.post-container {
+  width: 60%;
+}
+
+.post {
+  max-width: 600px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+.posted-img {
+
+  width: 100%;
+  height: 300px;
+}
+
+.post-section {
+  width: 150px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.post-heading {
+
+  width: 100%;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.post-subheading {
+  font-size: 16px;
+  font-weight: 400;
+  color: #5C5C5C;
+}
+
+.post-user-profile-pic {
+  height: 40px;
+  width: 40px;
+}
+
+.post-user-name {
+  padding: 0 5px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.v-and-s {
+  width: 160px;
+}
+
+.location-container {
+  width: 40%;
+  padding-left: 130px;
+  /* margin-left: 50px; */
+  padding-top: 60px;
+}
+
+.location {
+  font-size: 18px;
+  font-weight: 400;
+  width: 250px;
+}
+
+.location-info {
+  padding: 10px 0;
+}
+
+.location-below-text {
+  font-size: 16px;
+  color: #7f7f7f;
+}
+
+.post-d-and-l {
+  font-size: 18px;
+  font-weight: 500;
+  padding: 5px 10px 0 15px;
+}
+
+.post-choose-btn {
+  width: 92%;
+  background-color: white;
+  margin: 25px;
+}
+
+.sec {
+  height: 30px;
+}
+
+.top-right {
+  border: none;
+}
+
+.v-and-s {
+  width: 70px;
+}
+
+#id1 {
+  color: green;
+}
+
+#id2 {
+  color: red;
+}
+
+.arrow {
+  height: 20px;
+  width: 20px;
+  position: absolute;
+  top: 45px;
+  left: 20px;
+}
+
+.join {
+  position: absolute;
+  top: 40px;
+  right: 10px;
+  z-index: 5;
+  padding: 10px;
+}
+
+.join-btn {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-color: white;
+  border-radius: 5%;
+  padding: 5px 12px;
+
+}
+
+.leave {
+  position: absolute;
+  top: 40px;
+  right: 10px;
+  z-index: 5;
+  padding: 10px;
+}
+
+.leave-btn {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-color: white;
+  border-radius: 5%;
+  padding: 5px 12px;
+
+}
+
+.fltr {
+  border: none;
+  padding: 3px
+}
+
+.btn-id {
+  margin: 10px;
+}
+
+.edit-btn {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  background-color: #FF5C5C;
+  position: fixed;
+  bottom: 20px;
+  right: 50px;
+  z-index: 10;
+}
+
+.pen {
+  height: 57px;
+  width: 30px;
+  position: relative;
+  left: 14px;
+}
+
+
+
+
+
+.a-btn {
+  width: 89%;
+  height: 40px;
+  margin: 0 5%;
+  border: 1px solid;
+  border-color: #8b8b8b;
+  text-align: start;
+  background-color: rgb(222, 222, 222);
+
+}
+
+.sign-up-mid {
+  margin: 30px 0;
+}
+
+.eye {
+  position: relative;
+  padding-right: 5px;
+  /* left: 72%; */
+}
+
+.signin-btn {
+  background-color: #2F6CE5;
+  border: none;
+  color: white;
+}
+
+.signin-btn2 {
+  background-color: #2F6CE5;
+  border: none;
+  color: white;
+}
+
+.sign-down {
+  margin-top: 30px;
+}
+
+.sign-btn2 {
+  padding: 10px;
+  background-color: white;
+  width: 89%;
+  margin: 0 5%;
+  border: 1px solid;
+  border-color: #8b8b8b;
+}
+
+.forgot {
+  margin: 30px 35%;
+}
+
+.common {
+  padding-left: 8px;
+  padding-top: 5px;
+}
+
+.fname {
+  width: 50%;
+}
+
+.lname {
+  width: 50%;
+  /* border:1px solid grey; */
+  border-left: 1px solid grey;
+}
+
+.fbimg {
+  width: 18px;
+}
+
+.img-spn {
+  padding-right: 10px;
+}
+
+.last-text {
+  margin: 30px;
+  text-align: center;
+}
+
+.welcome {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.in-clr {
+  color: #2F6CE5
+}
+
+.sign-right-div-top {
+  text-align: right;
+
+}
+
+.sign-right-div-mid {
+  height: 80%;
+
+}
+
+.sign-right-div-mid img {
+  width: 400px;
+  position: relative;
+  top: 30px;
+}
+
+.sign-right-div-end {
+  text-align: center;
+}
+
+.horizontal {
+  border-radius: 15%;
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 10px;
+  color: #008A45;
+  background-color: #EFFFF4;
+}
+
+
+.grp {
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.grp-container {
+  min-width: 215px;
+}
+
+.grp-profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.grp-name {
+  font-size: 18px;
+}
+
+.follow {
+  background-color: rgb(206, 206, 206);
+  width: 70px;
+  text-align: center;
+  height: 30px;
+  border-radius: 20px;
+  padding: 2px;
+}
+
+.lev-grp-btn {
+  color: #6A6A6B;
+
+}
+
+.lv-right {
+  border: 1px solid #6A6A6B;
+  padding: 7px;
+}
+
+
+@media (min-width: 330px) and (max-width: 480px) {
+  .first-image {
+    height: 260px;
+  }
+
+  .first-image-text {
+    top: 200px;
+    left: 30px;
+  }
+
+  .first-image-first-text {
+    font-size: 20px;
+  }
+
+  .first-image-second-text {
+    font-size: 14px;
+  }
+
+  .mid-container {
+    padding: 0;
+  }
+
+
+  .post-section {
+    font-size: 16px;
+  }
+
+  .post-user-name {
+    font-size: 16px;
+  }
+
+  .post-user-profile-pic {
+    height: 35px;
+    width: 35px;
+  }
+
+  .post-d-and-l {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 590px) {
+  .first-image {
+    width: 100%;
+  }
+
+  .post {
+    width: 102%;
+  }
+
+  .first-image-text {
+    /* top */
+    left: 30px;
+  }
+
+  .mid-container {
+    padding: 0px;
+
+    width: 100%;
+  }
+
+  .post-container {
+    width: 100%;
+  }
+}
+
+@media (min-width: 590px) {
+  .v-and-s {
+    width: 150px;
+  }
+
+  .welcome {
+    font-size: 26px;
+  }
+
+  .cross {
+    display: none;
+  }
+
+  .signin-btn {
+    width: 370px;
+    display: block;
+    padding: 10px;
+    margin: 0 30px;
+  }
+
+  .signin-btn2 {
+    width: 360px;
+    margin: 0 30px;
+    display: block;
+    padding: 10px;
+  }
+
+  .post-heading {
+    font-size: 24px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  /* faint background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Optional: make the popup itself styled nicely */
+.overlay>* {
+  background: white;
+  /* padding: 20px; */
+  border-radius: 10%;
+  border-radius: 8px;
+  z-index: 1000;
+  min-width: 300px;
+}
